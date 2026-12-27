@@ -1,0 +1,10 @@
+Replace a file below with your own picture, keeping exactly the same file name.
+Then refresh the browser with Ctrl+F5.
+
+logo.png       The AJAIRA logo, everywhere on the site. Square, 256 x 256 or bigger.
+hero.png       The photo inside the post on the home page. About 720 x 440.
+developer.png  The developer photo on the About page. Square.
+login.png      The picture beside the log in form. About 800 x 640.
+signup.png     The picture beside the sign up form. About 800 x 640.
+
+Your name, role and links are in:  frontend/js/developer.js

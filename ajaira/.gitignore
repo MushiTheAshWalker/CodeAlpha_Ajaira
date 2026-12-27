@@ -1,0 +1,13 @@
+node_modules/
+.env
+backend/uploads/
+*.log
+!.env.example
+backend/uploads/
+*.log
+*.sql.gz
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
